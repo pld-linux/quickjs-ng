@@ -5,12 +5,12 @@
 Summary:	QuickJS - A mighty JavaScript engine
 Summary(pl.UTF-8):	QuickJS - potężny silnik JavaScriptu
 Name:		quickjs-ng
-Version:	0.18.0
+Version:	0.19.0
 Release:	1
 License:	MIT
 Group:		Libraries
 Source0:	https://github.com/quickjs-ng/quickjs/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	d926c997253dbebdcdc5f933b3382d8c
+# Source0-md5:	22101a9cc5689c586c917f6a4422827e
 URL:		https://quickjs-ng.github.io/quickjs/
 BuildRequires:	meson
 BuildRequires:	ninja
